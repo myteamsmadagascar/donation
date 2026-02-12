@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Union – Solidarité Toamasina</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#00eaff">
+
+<style>
+:root{
+  --neon-blue:#00eaff;
+  --neon-green:#00ff9c;
+  --bg:#050b14;
+  --card:#0b1220;
+  --text:#eaf6ff;
+}
+
+*{box-sizing:border-box}
+
+body{
+  margin:0;
+  font-family:system-ui,Arial;
+  background:radial-gradient(circle at top, #0b1a33, var(--bg));
+  color:var(--text);
+}
+
+/* HEADER */
+header{
+  text-align:center;
+  padding:20px 12px 10px;
+}
+header img{
+  height:72px;
+  filter:drop-shadow(0 0 18px var(--neon-blue));
+}
+
+/* SLIDER */
+.slider{
+  max-width:1100px;
+  margin:20px auto;
+  border-radius:22px;
+  background:#000;
+  overflow:hidden;
+  box-shadow:0 0 40px rgba(0,234,255,.25);
+}
+.slide{
+  display:none;
+  text-align:center;
+}
+.slide img{
+  width:100%;
+  height:420px;
+  object-fit:contain; /* 🔥 PLUS DE COUPURE */
+  background:#000;
+}
+.slide.active{display:block}
+
+/* CONTENT */
+.container{
+  max-width:1000px;
+  margin:auto;
+  padding:20px;
+  text-align:center;
+}
+h1{
+  font-size:30px;
+  margin:18px 0 10px;
+  text-shadow:0 0 18px rgba(0,234,255,.5);
+}
+p{
+  font-size:18px;
+  line-height:1.7;
+  opacity:.96;
+}
+
+/* ACTION BUTTONS */
+.actions{
+  display:flex;
+  gap:20px;
+  justify-content:center;
+  flex-wrap:wrap;
+  margin:34px 0;
+}
+
+/* DON BUTTON – PRIORITAIRE */
+.don-btn{
+  padding:20px 38px;
+  border-radius:999px;
+  text-decoration:none;
+  font-weight:900;
+  font-size:18px;
+  letter-spacing:.6px;
+  color:#001014;
+  background:linear-gradient(90deg,var(--neon-green),var(--neon-blue));
+  box-shadow:
+    0 0 25px rgba(0,255,156,1),
+    0 0 60px rgba(0,234,255,1);
+  animation:pulse 2s infinite;
+}
+@keyframes pulse{
+  0%{box-shadow:0 0 18px rgba(0,255,156,.8)}
+  50%{box-shadow:0 0 45px rgba(0,234,255,1)}
+  100%{box-shadow:0 0 18px rgba(0,255,156,.8)}
+}
+
+/* SECOND BUTTON */
+.secondary-btn{
+  padding:16px 28px;
+  border-radius:999px;
+  text-decoration:none;
+  font-weight:700;
+  color:var(--text);
+  border:2px solid var(--neon-blue);
+  box-shadow:0 0 20px rgba(0,234,255,.5);
+}
+
+/* INFO BOX */
+.box{
+  background:linear-gradient(180deg,#0b1220,#060c18);
+  border-radius:20px;
+  padding:26px;
+  margin:26px 0;
+  box-shadow:0 0 30px rgba(0,234,255,.18);
+  text-align:left;
+}
+
+/* NOTICE */
+.notice{
+  margin-top:24px;
+  padding:16px;
+  border-radius:14px;
+  background:rgba(255,255,255,.08);
+  border:1px solid rgba(0,234,255,.3);
+  font-size:14px;
+}
+
+/* WHATSAPP */
+.whatsapp{
+  position:fixed;
+  right:18px;
+  bottom:18px;
+  background:#25d366;
+  color:white;
+  padding:16px 20px;
+  border-radius:999px;
+  text-decoration:none;
+  font-weight:800;
+  box-shadow:0 0 30px rgba(37,211,102,.9);
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:24px;
+  opacity:.7;
+  font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <img src="images/logocbf.png" alt="Combat de la Foi / Pain de Vie">
+</header>
+
+<!-- SLIDER -->
+<div class="slider">
+  <div class="slide active">
+    <img src="images/aide.png" alt="Solidarité Toamasina">
+  </div>
+  <div class="slide">
+    <img src="images/fanampiana.png" alt="Action humanitaire">
+  </div>
+</div>
+
+<div class="container">
+
+<h1>🤍 Mouvement de solidarité – Toamasina</h1>
+
+<p>
+Face aux épreuves que traversent de nombreuses familles à Toamasina,  
+nous avons lancé ce <strong>mouvement de solidarité</strong> pour unir les cœurs,  
+les prières et les actions concrètes.
+<br><br>
+Cette initiative est portée par <strong>Combat de la Foi / Pain de Vie</strong>,  
+dans un esprit d’amour, de transparence et d’entraide.
+Chaque don, matériel ou financier, est un soutien direct aux sinistrés.
+</p>
+
+<div class="actions">
+  <a class="don-btn" href="donation.html">🤍 FAIRE UN DON MAINTENANT</a>
+  <a class="secondary-btn" href="https://www.combatdelafoi-paindevie.club" target="_blank">
+    ✝️ QUI SOMMES-NOUS ?
+  </a>
+</div>
+
+<div class="box">
+<h3>📍 Lieux de dépôt de dons</h3>
+
+<p>
+<strong>Toamasina</strong><br>
+Le Petit Coin de Maëva (Onglerie)<br>
+Mme Salohy Ravelomanantsoa<br>
+📞 +261 32 11 79 325
+</p>
+
+<hr style="opacity:.2">
+
+<p>
+<strong>Antananarivo</strong><br>
+Page Facebook : Combat de la Foi / Pain de Vie<br>
+<a href="https://web.facebook.com/combatdelafoimadagascar" target="_blank" style="color:var(--neon-blue)">
+web.facebook.com/combatdelafoimadagascar
+</a>
+</p>
+
+<p>
+📞 +261 33 29 430 07 – Naomi Nisi (Fondatrice)<br>
+<a href="https://web.facebook.com/NaomiNisiRasamuel" target="_blank" style="color:var(--neon-blue)">
+Page Facebook Naomi Nisi
+</a>
+</p>
+</div>
+
+<div class="notice">
+⚠️ Nous acceptons toute aide,  
+<strong>mais aucune facture ne sera due</strong>.  
+Les dons sont entièrement volontaires.
+</div>
+
+</div>
+
+<footer>
+Combat de la Foi / Pain de Vie – Union de solidarité
+</footer>
+
+<a class="whatsapp" href="https://wa.me/261332943007" target="_blank">💬 WhatsApp</a>
+
+<script>
+let slides=document.querySelectorAll('.slide');
+let i=0;
+setInterval(()=>{
+  slides[i].classList.remove('active');
+  i=(i+1)%slides.length;
+  slides[i].classList.add('active');
+},4000);
+</script>
+
+</body>
+</html>
